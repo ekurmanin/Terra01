@@ -1,0 +1,4 @@
+vm_host     = "111.111.111.111"
+vm_user     = "ubuntu"
+vm_ssh_port = 22
+vm_ssh_key  = "~/.ssh/id_ed25519"
